@@ -8,3 +8,6 @@
     ## License
     MIT
     
+
+### Round 2 Update
+- Modify the app to also handle SVG captcha images.
